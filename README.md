@@ -1,2 +1,2 @@
-# Social
-This is my social subject.
+# Sample Repository
+It is just a sample.
